@@ -1,43 +1,80 @@
-<h align="center">
+## Engineering & Technical Expertise
 
-# Abdullah Youssef
+### Frontend Engineering
+Building modern, responsive, production-ready web applications and interfaces.
 
-### **Founder of SnabCode | Full-Stack Software Engineer & AI Automation Expert**
+- React.js — component-driven application development
+- Next.js
+- JavaScript (ES6+)
+- TypeScript
+- Tailwind CSS
+- HTML5 / CSS3
+- Responsive UI and application architecture
 
-[SnabCode](https://snabcode.com) is the software agency I founded, building production-grade web platforms, mobile apps, and automated workflows for businesses across the US, Gulf, and Egypt.
+### Mobile Application Development
+Developing cross-platform mobile applications and connected mobile experiences.
 
-Website: [founder.snabcode.com](https://founder.snabcode.com) | Agency: [snabcode.com](https://snabcode.com)
+- React Native
+- Expo
+- iOS application deployment
+- Navigation and state management
+- Real-time application features
+- Push notifications
+- Maps and location-based integrations
 
----
+### Backend Engineering
+Designing and developing APIs, business logic, integrations, and scalable server-side systems.
 
-## What I Work With
+- Node.js
+- Express.js
+- NestJS
+- Python
+- FastAPI
+- REST API development
+- Webhooks
+- Authentication and authorization
+- Role-Based Access Control (RBAC)
+- Real-time communication with Socket.io
 
-* **Frontend & Web:** React, Next.js, TypeScript, Tailwind CSS, HTML5/CSS3
-* **Mobile:** React Native, Expo, Socket.io
-* **Backend & Databases:** Node.js, Express, Python, PostgreSQL, MongoDB, Prisma ORM
-* **AI & Automation:** n8n, OpenAI integrations, WhatsApp API, custom LLM agents & webhooks
-* **DevOps & Infrastructure:** Docker, Linux (Ubuntu/RedHat), Nginx, GitHub Actions, VPS deployment
+### Databases & Data Management
 
----
+- PostgreSQL
+- MongoDB
+- Redis
+- Prisma ORM
+- Drizzle ORM
+- Database architecture and optimization
 
-## Recent Agency Projects (SnabCode)
+### Artificial Intelligence & RAG Engineering
+Building AI-powered applications that connect language models with real data, products, and business workflows.
 
-* **Trust Medical Transportation (TMT)** — NEMT SaaS platform featuring real-time driver/patient tracking maps and automated dispatch workflows.
-* **KeyC.ai** — AI credential management system featuring hard budget limits, live cost tracking, and one-click emergency kill switches.
-* **RCode.ai** — Specialized AI release engineering assistant tuned directly for R developers with saved session states and secure accounts.
-* **MedSupply SA** — Arabic-first medical procurement e-commerce platform built for buyers across Saudi Arabia with complete RTL support.
-* **Almida Insure** — Automated insurance platform managing policies, customers, and claims with self-triggering follow-up systems.
-* **Mansour Bikes** — Full-featured e-commerce storefront for a premier retail bike dealer featuring live carts and automated order tracking.
+- Large Language Model (LLM) integrations
+- Retrieval-Augmented Generation (RAG)
+- Embeddings and semantic search
+- Vector-based retrieval architectures
+- AI agents and tool calling
+- OpenAI API integrations
+- AI application development
+- Prompt engineering and context management
 
----
+### Integrations & Product Engineering
 
-## Let's Connect
+- Stripe and payment gateway integrations
+- Push notification systems
+- Google Maps and location services
+- WhatsApp Business API
+- SMS, email, and communication integrations
+- Third-party APIs and SDKs
+- File uploads and media management
+- Background jobs and automated workflows
 
-* **Website:** [abdullahyoussef.com](https://abdullahyoussef.com)
-* **Agency:** [snabcode.com](https://snabcode.com)
-* **Founder Portal:** [founder.snabcode.com](https://founder.snabcode.com)
-* **LinkedIn:** [linkedin.com/in/ap9ullah](https://www.linkedin.com/in/ap9ullah)
-* **GitLab:** [gitlab.com/ap9ullah](https://gitlab.com/ap9ullah)
-* **Email:** ap9ullah@gmail.com or founder@snabcode.com
+### DevOps & Infrastructure
 
-Open to high-impact freelance projects, agency partnerships, and ambitious engineering opportunities.
+- Docker
+- Linux (Ubuntu / Red Hat)
+- Nginx
+- VPS and server deployment
+- Git and GitHub Actions
+- CI/CD workflows
+- Production configuration and maintenance
+- Redis-backed infrastructure
